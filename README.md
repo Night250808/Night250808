@@ -21,4 +21,4 @@ Working in retail got me interested in the software behind the counter. What hap
 
 [Run the projects and tests](GUIDE.md) · [Python tests](test_projects.py) · [JavaScript tests](checks.mjs)
 
-These are learning projects with fictional data. OpenAI Codex generated the initial code, documentation and tests with my direction.
+These are learning projects with fictional data. Using help from OpenAI Codex to help with errors, documentation and tests with my direction.

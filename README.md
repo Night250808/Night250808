@@ -2,7 +2,7 @@
 
 **Computer Systems Engineering · Royal Holloway, University of London**
 
-Working in retail got me interested in the software behind the counter. What happens when two people try to reserve the last cable? When should a support tool ask a person for help? I’m exploring those questions through small projects in software engineering, cyber security and responsible AI.
+What I love most about software development is turning an idea into something I can run, test and improve. I enjoy figuring out why a program behaves differently from what I expected. That curiosity also draws me to cyber security and responsible AI.
 
 ## IT on the shop floor
 

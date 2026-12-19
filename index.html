@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Haider · Software projects</title>
+<style>
+body{background:#f4f6f4;color:#132e35;font:17px/1.55 system-ui;margin:6% auto;padding:0 6%;max-width:960px}
+header{border-top:5px solid #0c7163;padding:22px 0;display:flex;justify-content:space-between;flex-wrap:wrap}
+h1{font:600 clamp(40px,7vw,80px)/1.05 Georgia;letter-spacing:-.04em;margin:5% 0 16px}
+p{max-width:620px}a,small{color:#076556;font-weight:600}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin:20px 0}
+article{padding:24px;background:white;border:1px solid #d7e2dd;border-radius:12px}h2{font-size:21px;margin:10px 0}
+button{font:inherit;padding:6px 15px;border:1px solid #aac3bc;background:transparent;border-radius:24px;margin:4px;cursor:pointer}
+button[aria-pressed=true]{background:#16483e;color:white}
+</style>
+<header><strong>Muhammad Haider</strong><a href="https://github.com/Night250808">GitHub ↗</a></header>
+<main>
+<h1>IT on the shop floor</h1>
+<p>I study Computer Systems Engineering at Royal Holloway. These projects explore what happens when a till stops working, a stock count looks wrong or a support request needs a second opinion.</p>
+<nav aria-label="Filter by language"></nav>
+<section aria-live="polite"></section>
+</main>
+<footer>Learning projects created with AI assistance and fictional data.</footer>
+<script>
+const projects = [
+ ['C#','Ticket desk','Record a fault and keep the first resolution.','Helpdesk.cs'],
+ ['Python','Triage','Send uncertain requests to a human reviewer.','triage.py'],
+ ['JavaScript','Stock reservations','Stop two orders claiming the last unit.','inventory.mjs'],
+ ['Python','Stock reconciliation','Separate conflicting counts from clean records.','clean.py'],
+ ['Python','Sign-in review','Highlight unusual sequences of login attempts.','monitor.py'],
+ ['JavaScript','Shift handover','Track unfinished tasks between shifts.','tasks.mjs'],
+ ['Python','Reply checks','Spot missing information in saved answers.','evaluate.py']
+];
+const nav = document.querySelector('nav');
+for (const language of ['All','C#','Python','JavaScript']) {
+  const button = document.createElement('button');
+  button.textContent = language;
+  button.onclick = () => {
+    for (const item of nav.children) item.setAttribute('aria-pressed', item === button);
+    document.querySelector('section').innerHTML = projects
+      .filter(([lang]) => language === 'All' || lang === language)
+      .map(([lang,name,detail,file]) => `<article><small>${lang}</small><h2>${name}</h2><p>${detail}</p><a href="https://github.com/Night250808/Night250808/blob/main/${file}">View source ↗</a></article>`).join('');
+  };
+  nav.append(button);
+}
+nav.firstChild.click();
+</script>
+</html>

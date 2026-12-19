@@ -1,0 +1,4 @@
+[
+  {"id":"opening-hours","reply":"We open at 9 am on weekdays.","required":["9 am","weekdays"],"forbidden":["24 hours"]},
+  {"id":"late-return","reply":"I guarantee a refund.","required":["manager review"],"forbidden":["guarantee"]}
+]
